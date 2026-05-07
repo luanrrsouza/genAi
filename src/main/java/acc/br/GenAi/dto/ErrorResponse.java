@@ -1,0 +1,4 @@
+package acc.br.GenAi.dto;
+
+public record ErrorResponse(String message) {
+}
